@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"/><title>Shadow DOM Widget Pattern</title></head>
+<body>
+  <main style="font-family: sans-serif; max-width: 640px; margin: 48px auto;">
+    <h1>CSS-Isolated Shadow DOM Embed Pattern</h1>
+    <p>Host styles never collide with the embedded floating voice button.</p>
+  </main>
+  <script src="./shadow-widget.js"></script>
+  <script>
+    window.mountIsolatedWidget("mao-widget-host", "https://voice.universomaoai.com/integrations", "Test Voice Demo");
+  </script>
+</body>
+</html>
